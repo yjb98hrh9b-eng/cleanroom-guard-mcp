@@ -1,0 +1,18 @@
+[project]
+name = "cleanroom-guard-mcp"
+version = "1.0.0"
+description = "Zero-dependency MCP server and pre-commit CLI scanning prompts, secrets, PII, Git staged blobs, and Office (.xlsx/.docx) internal XML archives."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cleanroom-guard-mcp = "cleanroom_guard_mcp:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["cleanroom_guard_mcp"]

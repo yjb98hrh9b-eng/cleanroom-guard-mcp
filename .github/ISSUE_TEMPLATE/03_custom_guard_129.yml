@@ -1,0 +1,17 @@
+name: "Order $129 Custom AI Guardrail Pipeline"
+description: "Order CR-CUSTOM-129 ($129 USDT TRC20) — 48h custom sanitization & prompt-injection guardrail integration."
+title: "[ORDER][CR-CUSTOM-129] "
+labels: ["order", "custom"]
+body:
+  - type: textarea
+    id: spec
+    attributes:
+      label: Pipeline Scope (no secrets or credentials)
+      placeholder: "Describe your agent framework, CI/CD target, and document formats."
+    validations:
+      required: true
+  - type: input
+    id: txid
+    attributes:
+      label: Optional TxID (leave blank to confirm scope first)
+      placeholder: "64-hex transaction hash"

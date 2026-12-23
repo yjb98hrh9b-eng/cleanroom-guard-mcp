@@ -1,0 +1,18 @@
+name: "Claim $29 Cleanroom Guard Pro CI Pack"
+description: "Claim CR-CI-29 ($29 USDT TRC20) — GitHub Actions DLP gate, custom regex packs & compliance report generator."
+title: "[CLAIM][CR-CI-29] "
+labels: ["order", "pro"]
+body:
+  - type: input
+    id: txid
+    attributes:
+      label: Official USDT (TRC20) TxID (29.00 USDT)
+      description: "Address: TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4 | Contract: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+      placeholder: "64-hex transaction hash"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Target Compliance Profile (GDPR / HIPAA / Custom Patterns — never paste real secrets)
+      placeholder: "Preferred regex categories or CI runner."
