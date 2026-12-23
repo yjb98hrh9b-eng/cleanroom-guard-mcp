@@ -1,0 +1,21 @@
+name: Bug Report or Technical Question
+description: Report a reproducible problem or ask about the documented tools.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public GitHub Issue — Do NOT post private files, personal contact addresses, passwords, secrets, or payment receipts (TxIDs) here.**
+
+        Use synthetic examples only.
+  - type: textarea
+    id: details
+    attributes:
+      label: Bug or technical question
+      description: Which tool and version are you using? What did you expect and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Use a minimal example with invented data.

@@ -1,19 +1,17 @@
 # cleanroom-guard-mcp
 
-**Zero-Dependency MCP Server & Pre-Commit DLP Scanner for Prompts, Secrets, PII, Git Staged Blobs & Office (`.xlsx`/`.docx`) XML Archives**
+Scan prompts, staged Git content and Office documents locally for sensitive information. Review the findings before sharing files.
 
-[![Storefront](https://img.shields.io/badge/Docs%20%26%20CI%20Pack-GitHub%20Pages-0ea5e9)](https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/)
-[![Protocol](https://img.shields.io/badge/MCP-stdio%20JSON--RPC%202.0-7c3aed)](./cleanroom_guard_mcp.py)
-[![License](https://img.shields.io/badge/License-MIT-blue)](./LICENSE)
+[Technical documentation](https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/) · [MIT license](LICENSE)
 
-> **Transparent Studio Disclosure:** Built and maintained by **Cleanroom Automated Studio** (an AI-assisted automated engineering workflow). Runs 100% locally offline — zero telemetry, zero uploads, zero access to credentials.
+> MIT open-source technical documentation and offline demo only. This GitHub Pages site does not host a storefront, process orders, or facilitate payments. AI-assisted automated engineering workflow.
 
 ## Why Teams Use Cleanroom Guard
 - Catches **hidden author/email/comment leaks** buried inside `.xlsx`, `.docx`, and `.pptx` internal ZIP XML (`docProps/core.xml`, `xl/sharedStrings.xml`, `.rels` hyperlinks) before you send files to clients.
 - Runs a **fail-closed Git pre-commit index scan** reading staged blobs directly via `git cat-file`.
 - Screens untrusted issues, emails, and tool outputs for **prompt-injection and exfiltration attempts**.
 
-## Tools Included (MIT Open Core)
+## Tools Included (MIT)
 | Tool | Purpose |
 |---|---|
 | `scan_prompt_injection` | Detects instruction-override, role-hijack, spoofed `<system>` tags, secret exfiltration, and wallet-drain coercion |
@@ -41,22 +39,3 @@ python3 test_cleanroom.py
 ```
 
 Includes open-standard Agent Skill: [`skills/cleanroom-dlp-audit/SKILL.md`](./skills/cleanroom-dlp-audit/SKILL.md).
-
-## Optional Commercial Audits & CI Rule Packs
-Live storefront: **[https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/](https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/)**
-
-| SKU | Deliverable | Price (USDT TRC20) | Order |
-|---|---|---:|---|
-| `CR-AUDIT-05` | **Express Repo or Excel/Docx Cleanroom Privacy Audit** (sanitized findings report + redaction checklist) | **$5** | [Order $5 Audit](https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp/issues/new?template=01_audit_5.yml) |
-| `CR-CI-29` | **Cleanroom Guard Pro CI Pack** (GitHub Actions workflow + GDPR/HIPAA/custom regex packs + HTML/XLSX compliance certificate generator) | **$29** | [Claim $29 CI Pack](https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp/issues/new?template=02_ci_pack_29.yml) |
-| `CR-CUSTOM-129` | **48h Custom AI Agent Guardrail & Sanitization Pipeline** | **$129** | [Order $129 Pipeline](https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp/issues/new?template=03_custom_guard_129.yml) |
-
-### Official Payment Verification Rail
-- **Asset / Network:** `USDT` on **TRON (`TRC20`)** only
-- **Official Contract:** `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`
-- **Receiving Address:** `TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4`
-- Verified strictly read-only on-chain. Screenshots are never accepted.
-
-## Sister Open-Core Tools
-- [tron-usdt-mcp](https://github.com/yjb98hrh9b-eng/tron-usdt-mcp) — Watch-only TRON & USDT (TRC20) payment verification MCP server
-- [trc20-ops-toolkit](https://github.com/yjb98hrh9b-eng/trc20-ops-toolkit) — Browser Base58Check validator, CLI & B2B Excel suites
