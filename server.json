@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yjb98hrh9b-eng/cleanroom-guard-mcp",
+  "title": "Cleanroom DLP & Git Guard MCP",
+  "description": "Zero-dependency MCP scanning secrets, PII, Git blobs, and Office XML archives.",
+  "version": "1.0.0",
+  "websiteUrl": "https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/",
+  "repository": {
+    "url": "https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/yjb98hrh9b-eng/cleanroom-guard-mcp/main/assets/logo-400x400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp/releases/download/v1.0.0/cleanroom-guard-mcp.mcpb",
+      "fileSha256": "fee29c55e00935b71f34bbe0951911eadc25ab3e4782b62437ca3dae6b9b6949",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+name: 24h Commercial Service / Batch Audit Request
+description: Request a fixed-price 24h managed audit or custom integration from AutoOps Studio (prepayment confirmed before custom work).
+title: "[Order]: Cleanroom DLP & Git Guard MCP — "
+labels: ["commercial-inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **AutoOps Studio** is an async-only, AI-assisted engineering studio. All custom work begins **only after written scope confirmation and verified prepayment** (zero speculative work).
+        Prefer private email? Write to `24vivo@proton.me`.
+
+  - type: dropdown
+    id: package_tier
+    attributes:
+      label: Package Tier
+      options:
+        - "Tier 1 — Pre-Push Scan ($29 / 24h)"
+        - "Tier 2 — CI Gate Setup ($49 / 24h)"
+        - "Tier 3 — Multi-Repo Audit ($129 / 24h)"
+        - "Custom Fixed-Price Scope (quote within 12h)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Dataset / Integration Scope (do NOT paste secrets or private data in public issues)
+      description: Briefly describe file count, format, or target integration. We will switch to private email for any non-public data.
+      placeholder: e.g., 85 supplier GeoJSON plots, need TRACES-NT preflight + XLSX register within 24h.
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: Target Deadline (UTC)
+      placeholder: e.g., 2026-12-26 12:00 UTC
+
+  - type: dropdown
+    id: payment_rail
+    attributes:
+      label: Preferred Settlement Rail (non-custodial invoice issued upon scope agreement)
+      options:
+        - "USDT (TRON / TRC20)"
+        - "USDC (Base / Solana / Arbitrum / Polygon / Ethereum)"
+        - "BTC / ETH / SOL"
+        - "Other legal rail (specify below)"
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: Private Reply Channel (optional — or email 24vivo@proton.me referencing this issue number)
+      placeholder: Company domain or preferred contact reference

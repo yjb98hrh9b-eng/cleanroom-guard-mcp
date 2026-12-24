@@ -39,3 +39,23 @@ python3 test_cleanroom.py
 ```
 
 Includes open-standard Agent Skill: [`skills/cleanroom-dlp-audit/SKILL.md`](./skills/cleanroom-dlp-audit/SKILL.md).
+
+---
+
+## Managed 24h Batch Audits & Commercial Integration (AutoOps Studio)
+
+Need a turnkey 24-hour batch run, custom automation adapter, or zero-macro Excel deliverable built on top of this MIT tool?
+
+**Clean-Room Secrets, PII & Office XML Repository Audit**
+
+| Fixed-Price Package | Included Deliverable (24h turnaround) |
+|---|---|
+| **Tier 1 — Pre-Push Scan ($29 / 24h)** | 1 repository or deliverable batch scanned for secret/PII/identifier leaks + findings report. |
+| **Tier 2 — CI Gate Setup ($49 / 24h)** | Custom blocklist rules + pre-commit/GitHub Actions DLP gate configured for 1 repo. |
+| **Tier 3 — Multi-Repo Audit ($129 / 24h)** | Up to 5 repos + `.xlsx`/`.docx` internal XML hygiene audit & remediation checklist. |
+
+- **How ordering works (no upfront risk to either side):**
+  1. Open a structured **[24h Commercial Service Request](https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp/issues/new?template=commercial_service_request.yml)** or email **`24vivo@proton.me`** (`Subject: cleanroom-guard-mcp — Tier`).
+  2. Receive written scope confirmation + a locked invoice reference (`A-ORD-...`) supporting **`USDT (TRC20)`** directly or multi-chain **`USDC` (Base / Solana / Arbitrum / Polygon / Ethereum), `BTC`, `ETH`, `SOL`** via non-custodial settlement.
+  3. **Custom production starts only after written scope agreement and verified prepayment.**
+- **Disclosure:** AutoOps Studio is an async-only, AI-assisted engineering studio delivering deterministic, test-verified outputs (no voice/video calls; no legal/regulatory certification).
