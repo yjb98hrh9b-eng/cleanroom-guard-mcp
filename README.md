@@ -1,5 +1,7 @@
 # cleanroom-guard-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yjb98hrh9b-eng-cleanroom-guard-mcp-d36faced/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yjb98hrh9b-eng-cleanroom-guard-mcp-d36faced)
+
 Scan prompts, staged Git content and Office documents locally for sensitive information. Review the findings before sharing files.
 
 [Technical documentation](https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/) · [MIT license](LICENSE)
